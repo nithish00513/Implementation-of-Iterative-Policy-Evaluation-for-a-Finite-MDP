@@ -179,8 +179,8 @@ V, iterations = policy_evaluation(
     theta
 )
 
-print("Name: Syed Abbu Rehan")
-print("Register Number: 212223240165")
+print("Name: Nithish kumar s")
+print("Register Number: 212224230190")
 print("Number of iterations:", iterations)
 print("\nState-Value Function:")
 print(V)
